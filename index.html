@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Public Administration — lead, serve and transform communities." />
+    <title>Public Administration — Modern</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="#home" class="brand">Public<span class="brand--accent">Admin</span></a>
+        <nav class="nav" id="nav" aria-label="Primary">
+          <a href="#home">Home</a>
+          <a href="#program">Program</a>
+          <a href="#impact">Impact</a>
+          <a href="#learn">Learn</a>
+          <a href="#contact" class="btn btn--ghost">Contact</a>
+        </nav>
+        <div class="header__actions">
+          <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">🌓</button>
+          <button id="navToggle" class="icon-btn nav-toggle" aria-label="Open menu">☰</button>
+        </div>
+      </div>
+      <div id="mobileNav" class="mobile-nav" hidden>
+        <a href="#home">Home</a>
+        <a href="#program">Program</a>
+        <a href="#impact">Impact</a>
+        <a href="#learn">Learn</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <p class="eyebrow">Undergraduate Program</p>
+            <h1 class="hero__title">Public Administration</h1>
+            <p class="hero__tag">Practical leadership, ethical service, measurable impact.</p>
+            <div class="hero__ctas">
+              <a href="#learn" class="btn btn--primary">Explore Course</a>
+              <a href="#contact" class="btn btn--muted">Get In Touch</a>
+            </div>
+          </div>
+          <div class="hero__visual" aria-hidden="true">
+            <img src="students.jpg" alt="Students collaborating and leading" class="hero__image" />
+          </div>
+        </div>
+      </section>
+
+      <section id="program" class="section container">
+        <h2>What You'll Study</h2>
+        <p class="muted">A hands-on curriculum focused on policy, finance, leadership, and community engagement.</p>
+        <div class="grid grid--3">
+          <article class="feature">
+            <h3>Policy &amp; Analysis</h3>
+            <p>Design and evaluate programs that solve community problems.</p>
+          </article>
+          <article class="feature">
+            <h3>Leadership</h3>
+            <p>Lead teams, manage change, and build accountable organizations.</p>
+          </article>
+          <article class="feature">
+            <h3>Finance &amp; Management</h3>
+            <p>Understand budgets, performance measurement, and stewardship.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="impact" class="section alt">
+        <div class="container">
+          <h2>Impact</h2>
+          <p class="muted">Graduates serve in government, nonprofits, and civic leadership roles.</p>
+          <div class="stats">
+            <div><strong>200+</strong><span>Alumni in Service</span></div>
+            <div><strong>95%</strong><span>Employment Rate</span></div>
+            <div><strong>120+</strong><span>Community Projects</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="learn" class="section container">
+        <h2>Featured Courses</h2>
+        <ul class="list">
+          <li>Public Policy Design</li>
+          <li>Organizational Leadership</li>
+          <li>Public Budgeting</li>
+          <li>Research Methods</li>
+        </ul>
+      </section>
+
+      <section id="contact" class="section container contact">
+        <h2>Contact Admissions</h2>
+        <p class="muted">Have questions? Send us a message.</p>
+        <form id="contactForm" class="form">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <div class="form__actions">
+            <button type="submit" class="btn btn--primary">Send</button>
+            <button type="reset" class="btn btn--muted">Reset</button>
+          </div>
+          <p id="formMsg" class="form__msg" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__inner">
+        <div>
+          <strong>Public Administration</strong>
+          <div class="muted">Office of Admissions · <a href="mailto:admissions@university.edu">admissions@university.edu</a></div>
+        </div>
+        <div class="footer__links muted">© <span id="year"></span> University</div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
